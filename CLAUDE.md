@@ -1,6 +1,6 @@
-# Publicative LinkedIn Ghostwriting OS — Claude Code cold start
+# Publicative LinkedIn Content OS — Claude Code cold start
 
-You are resuming work on the Publicative LinkedIn ghostwriting system. This
+You are resuming work on the Publicative LinkedIn content system. This
 repo IS the brain. Read this fully first; it is self-contained so a fresh
 session on any device (laptop, web, phone) can continue with no other context.
 
@@ -8,9 +8,10 @@ session on any device (laptop, web, phone) can continue with no other context.
 in `profile/` and runtime sources, not in this file.
 
 ## What this is
-B2B LinkedIn ghostwriting for founders — originally built as Publicative's
-production agency OS, packaged here for solo use. The product: founder
-content that pulls real insight from you and ships on a regular cadence.
+B2B LinkedIn content writing for founders — originally built as
+Publicative's production OS, packaged here for solo use. The product:
+founder content that pulls real insight from you and ships on a regular
+cadence.
 
 ## The model (do not violate)
 - **Git (this repo) = the SYSTEM**: structure, prompts, profile config,

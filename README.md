@@ -1,6 +1,6 @@
-# Publicative LinkedIn Ghostwriting OS
+# Publicative LinkedIn Content OS
 
-The operating system for B2B LinkedIn ghostwriting — built at Publicative,
+The operating system for B2B LinkedIn content — built at Publicative,
 packaged here for solo use.
 
 This repo is the **system** (structure, logic, profile config). Your
