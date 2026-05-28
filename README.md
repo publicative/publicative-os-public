@@ -21,11 +21,13 @@ git add -A && git commit -m "what changed" && git push
 Open Claude Code on this repo (any device). It auto-reads `CLAUDE.md` and
 knows the entire system. That is the cold-start button.
 
-## Setup
-1. Edit `profile/context-pack.md` — your voice, ICP, pillars, lexicon.
-2. Edit `profile/package.md` — cadence, source mode, routing.
-3. (Optional) Edit `profile/notion-map.md` if using Notion as your CMS.
-4. The pipeline is ready once `profile/` is filled in.
+## Setup (one prompt)
+See **`SETUP.md`**. Paste one prompt into Claude Code — it interviews you,
+writes your voice + pillars, builds your Notion content calendar, and
+generates your first month of posts.
+
+Prefer to do it by hand? Fill in `profile/context-pack.md` (voice, ICP,
+pillars) + `profile/package.md` (cadence), then run the pipeline.
 
 ## Structure
 `profile/` (your config) · `pipeline/` · `skills/` · `workflows/` · `ops/`
