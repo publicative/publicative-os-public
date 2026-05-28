@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+id_rsa*
+# raw transcripts / PII must never enter git
+transcripts/
+*.transcript.txt
+secrets/
